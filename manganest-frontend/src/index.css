@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+.auth-card {
+  @apply bg-white p-8 rounded-lg shadow-lg w-96 max-w-full;
+}
+
+.auth-input {
+  @apply w-full mb-4 p-3 border rounded focus:outline-none focus:ring-2 focus:ring-blue-500;
+}
+
+.auth-button {
+  @apply w-full bg-[#42b983] text-white py-3 rounded hover:bg-[#50c090] hover:shadow-lg hover:cursor-pointer transition-colors;
+}
+
+.auth-error {
+  @apply text-red-500 text-sm mt-2;
+}
+
+.auth-container {
+  @apply flex flex-col items-center justify-center  bg-gray-100 px-4;
+}
+
+.auth-title {
+  @apply text-3xl font-bold mb-6 text-gray-800;
+}
+
+.view-button{
+  @apply bg-blue-500 text-white px-3 py-1 rounded mr-2 hover:bg-blue-600 hover:cursor-pointer transition-colors;
+}
+
+.edit-creds-button {
+  @apply bg-teal-500 text-white px-3 py-1 rounded mr-2 
+         hover:bg-teal-600 hover:cursor-pointer transition-colors;
+}
+
+
+.delete-button{
+  @apply bg-red-500 text-white px-3 py-1 rounded hover:bg-red-600 hover:cursor-pointer transition-colors;
+}
+
+.edit-input {
+  @apply border rounded-md w-full px-3 py-2 focus:ring-2 focus:ring-[#42b983] outline-none;
+}
+
+button{
+  @apply hover:cursor-pointer;
+}
